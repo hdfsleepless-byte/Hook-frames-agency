@@ -1,0 +1,6 @@
+{
+  "name": "Hook Frames Agency",
+  "description": "AI ad studio making UGC videos, video ads, AI commercials, motion graphics and static ads for brands and dropshippers. Get a quote today.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
